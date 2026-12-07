@@ -1,28 +1,16 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-07",
   "threshold": 5,
   "window_days": 30,
   "noise_ratio_threshold": 0.8,
   "stats": {
     "Pocket Gamer": {
-      "total": 17,
+      "total": 14,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
     "Yahoo!ニュース": {
-      "total": 11,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "게임와이": {
-      "total": 10,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "GamesIndustry.biz": {
       "total": 10,
       "noise": 0,
       "reasons": {},
@@ -34,49 +22,61 @@
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "ผู้จัดการออนไลน์": {
+    "Vietnam.vn": {
       "total": 8,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
     "LINE TODAY": {
+      "total": 8,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "GamesIndustry.biz": {
+      "total": 8,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "games.gg": {
       "total": 7,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "bangkokbiznews": {
+    "Facebook": {
       "total": 7,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
     "ประชาชาติธุรกิจ": {
+      "total": 7,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "게임와이": {
+      "total": 7,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "ผู้จัดการออนไลน์": {
+      "total": 7,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "bangkokbiznews": {
       "total": 6,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "Vietnam.vn": {
-      "total": 6,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Thisisgame Thailand": {
-      "total": 6,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "ｄメニューニュース": {
-      "total": 5,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Facebook": {
+    "EU Digital Strategy": {
       "total": 5,
       "noise": 0,
       "reasons": {},
@@ -88,37 +88,43 @@
       "reasons": {},
       "noise_ratio": 0.0
     },
+    "게임톡": {
+      "total": 4,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
     "UK Gov (Children Online Safety)": {
       "total": 4,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "EU Digital Strategy": {
+    "ｄメニューニュース": {
       "total": 4,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "電ファミニコゲーマー": {
-      "total": 4,
+    "Marketeer Online": {
+      "total": 3,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "게임톡": {
+    "Focus Gaming News": {
+      "total": 3,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "게임메카": {
       "total": 3,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
     "สยามรัฐ": {
-      "total": 3,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "games.gg": {
       "total": 3,
       "noise": 0,
       "reasons": {},
@@ -136,19 +142,67 @@
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "Instant Gaming News": {
-      "total": 3,
+    "Lag.vn": {
+      "total": 2,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "ニコニコニュース": {
-      "total": 3,
+    "www.ch7.com": {
+      "total": 2,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "ドリームニュース": {
+      "total": 2,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "มิติหุ้น": {
+      "total": 2,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "posttoday": {
+      "total": 2,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "Infoseek": {
+      "total": 2,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "Online Station": {
+      "total": 2,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "شبكة تواصل الإخبارية": {
+      "total": 2,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "แนวหน้า": {
+      "total": 2,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
     "thairath.co.th": {
+      "total": 2,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "IGN": {
       "total": 2,
       "noise": 0,
       "reasons": {},
@@ -208,12 +262,6 @@
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "게임뷰": {
-      "total": 2,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
     "Reuters": {
       "total": 2,
       "noise": 0,
@@ -226,31 +274,7 @@
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "Mashdigi": {
-      "total": 2,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Focus Gaming News": {
-      "total": 2,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Insider Gaming": {
-      "total": 2,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
     "CDC Gaming": {
-      "total": 2,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Simply Wall St": {
       "total": 2,
       "noise": 0,
       "reasons": {},
@@ -274,25 +298,19 @@
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "게임메카": {
-      "total": 2,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
     "Massively Overpowered": {
       "total": 2,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "Online Station": {
+    "Instant Gaming News": {
       "total": 2,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "이투데이": {
+    "Thisisgame Thailand": {
       "total": 2,
       "noise": 0,
       "reasons": {},
@@ -304,7 +322,7 @@
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "iXBT.games": {
+    "電ファミニコゲーマー": {
       "total": 2,
       "noise": 0,
       "reasons": {},
@@ -316,49 +334,163 @@
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "YouTube": {
-      "total": 2,
+    "The Detroit News": {
+      "total": 1,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "แนวหน้า": {
-      "total": 2,
+    "플레이포럼": {
+      "total": 1,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "California AG": {
-      "total": 2,
+    "게임포커스": {
+      "total": 1,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "매일경제": {
-      "total": 2,
+    "shattered.io": {
+      "total": 1,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "spacebar.th": {
-      "total": 2,
+    "Yahoo Sports": {
+      "total": 1,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "thansettakij": {
-      "total": 2,
+    "The Drinks Business": {
+      "total": 1,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "THE BETTER": {
-      "total": 2,
+    "KAI-YOU": {
+      "total": 1,
       "noise": 0,
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "ドリームニュース": {
+    "The Momentum": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "www.biztalknews.com": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "Flashfly": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "Lawsuit Information Center": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "부산일보": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "CP24": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "Share2Trade": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "RED FM Canada": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "Roblox": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "PUBG: BATTLEGROUNDS": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "Gadgetren": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "RG.org": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "GameDev.net": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "AppDisqus": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "4Gamers": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "noyb": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "Steenz(スティーンズ)": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "Modern Diplomacy": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "The BayNet": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "Unite.AI": {
       "total": 1,
       "noise": 0,
       "reasons": {},
@@ -394,19 +526,7 @@
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "มิติหุ้น": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
     "Economy Bolivia": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Infoseek": {
       "total": 1,
       "noise": 0,
       "reasons": {},
@@ -425,12 +545,6 @@
       "noise_ratio": 0.0
     },
     "Newscast.jp": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "شبكة تواصل الإخبارية": {
       "total": 1,
       "noise": 0,
       "reasons": {},
@@ -491,6 +605,12 @@
       "noise_ratio": 0.0
     },
     "K-Tipp": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "게임뷰": {
       "total": 1,
       "noise": 0,
       "reasons": {},
@@ -628,6 +748,12 @@
       "reasons": {},
       "noise_ratio": 0.0
     },
+    "Mashdigi": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
     "Tech Times": {
       "total": 1,
       "noise": 0,
@@ -659,6 +785,12 @@
       "noise_ratio": 0.0
     },
     "GGB Magazine": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "Insider Gaming": {
       "total": 1,
       "noise": 0,
       "reasons": {},
@@ -730,12 +862,6 @@
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "Marketeer Online": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
     "banmuang.co.th": {
       "total": 1,
       "noise": 0,
@@ -767,6 +893,12 @@
       "noise_ratio": 0.0
     },
     "สยามนิวส์": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "Simply Wall St": {
       "total": 1,
       "noise": 0,
       "reasons": {},
@@ -886,6 +1018,12 @@
       "reasons": {},
       "noise_ratio": 0.0
     },
+    "이투데이": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
     "Gamebrott.com": {
       "total": 1,
       "noise": 0,
@@ -988,12 +1126,6 @@
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "IGN": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
     "IGN España": {
       "total": 1,
       "noise": 0,
@@ -1013,6 +1145,12 @@
       "noise_ratio": 0.0
     },
     "O Antagonista": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "iXBT.games": {
       "total": 1,
       "noise": 0,
       "reasons": {},
@@ -1114,6 +1252,12 @@
       "reasons": {},
       "noise_ratio": 0.0
     },
+    "YouTube": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
     "넘버스": {
       "total": 1,
       "noise": 0,
@@ -1145,12 +1289,6 @@
       "noise_ratio": 0.0
     },
     "Gamekult": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Lag.vn": {
       "total": 1,
       "noise": 0,
       "reasons": {},
@@ -1252,12 +1390,6 @@
       "reasons": {},
       "noise_ratio": 0.0
     },
-    "posttoday": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
     "Culturellement Vôtre": {
       "total": 1,
       "noise": 0,
@@ -1271,6 +1403,12 @@
       "noise_ratio": 0.0
     },
     "6abc Philadelphia": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "California AG": {
       "total": 1,
       "noise": 0,
       "reasons": {},
@@ -1301,6 +1439,12 @@
       "noise_ratio": 0.0
     },
     "にじめん": {
+      "total": 1,
+      "noise": 0,
+      "reasons": {},
+      "noise_ratio": 0.0
+    },
+    "매일경제": {
       "total": 1,
       "noise": 0,
       "reasons": {},
@@ -1349,342 +1493,6 @@
       "noise_ratio": 0.0
     },
     "Teenee.com": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "www.ch7.com": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "WOAI": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "www.famtimes.co.kr": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "جهات الإخبارية": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "The Times of India": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "MGR Online": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "주간경향": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "4Gamers": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "PUBG: BATTLEGROUNDS": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "ゲーム情報！ゲームのはなし": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "アニメ！アニメ！": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "글로벌E": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Yahoo Sports": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Tom's Hardware": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Thaipost.net": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "News1Live": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Infocielo": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "게임인": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Business Daily": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Time Extension": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "マイナビニュース": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "TNOnline": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "www.topnews.co.th": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "ch7.com": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "ABEMA": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "월요신문": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "청년일보": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "인더스트리뉴스": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "合同会社ロケットボーイズ": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "IMDb": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "TerraBKK": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "PChome Online 新聞": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "COOL-STYLE 潮流生活網": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "玩具人 TOY PEOPLE": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "https://ai-hikari-ai.com/": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "네이버 프리미엄콘텐츠": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "더팩트": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "부산일보": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Apple Developer News": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "로이슈": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "สำนักข่าวอินโฟเควสท์": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "اليوم السابع": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "موقع القيادي": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "TAG24": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Pasquale Pillitteri": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "AI타임스": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Znews": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "インサイド": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "unpublished.ca": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Siliconera": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Memeburn": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "中日BIZナビ": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "BigGo ファイナンス": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "디스이즈게임": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "VOI.ID": {
-      "total": 1,
-      "noise": 0,
-      "reasons": {},
-      "noise_ratio": 0.0
-    },
-    "Bola na Rede": {
       "total": 1,
       "noise": 0,
       "reasons": {},
